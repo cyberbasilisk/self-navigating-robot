@@ -2,8 +2,9 @@
 
 A custom differential-drive robot that builds a map of a room with SLAM, localizes on that map and drives itself to goal points using Nav2. Everything runs in Gazebo Harmonic with ROS2 Jazzy.
 
-
+<p align="center">
 <img width="720" height="442" alt="nav_slam" src="https://github.com/user-attachments/assets/e22b8d99-e306-4810-9a57-d408e7eb9ce1" />
+<p/>
 
 
 ### Steps
